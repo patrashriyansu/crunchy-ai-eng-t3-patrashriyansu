@@ -7,7 +7,7 @@
 | Three prompts and 30 answerable evaluation questions | Done | evaluate.py, results.json |
 | Ten unanswerable questions | Done for test set | unanswerable.json, results.json, EVAL.md |
 | Cost and latency | Done | EVAL.md, results.json |
-| Public demo | Live with limitation | web_demo.py serves TF-IDF excerpts. The full MiniLM/SmolLM2 pipeline runs locally. |
+| Public demo | Implemented | web_demo.py runs quantized MiniLM retrieval and SmolLM2 generation. It can return a verified documentation excerpt when the generated answer omits a recognized API name. |
 
 Status reflects the recorded evidence. See README.md for execution instructions.
 

@@ -10,7 +10,9 @@ The local model is small and may hallucinate. The refusal filter is a limited he
 
 ## Public demo
 
-The public demo uses a lightweight TF-IDF excerpt retriever. The full local experiment in rag.py uses MiniLM and SmolLM2.
+The public demo uses MiniLM vector retrieval and quantized SmolLM2 generation through ONNX Runtime. The first start downloads public model files and verifies their SHA-256 checksums. The included vectors were created by the local MiniLM experiment. The query encoder uses a quantized model, so rankings may differ slightly from the local experiment. The deployment runs one generation at a time to limit memory use.
+
+Select a prompt version to compare the three instructions. A recognized API lookup can return a documentation excerpt when the generated answer omits its name. The small generator can still make mistakes. Set `WEB_MODEL_DIR` to reuse a model cache.
 
 Install `requirements-web.txt` and run `python web_demo.py`. Open port 8000 or the port set by `PORT`.
 
