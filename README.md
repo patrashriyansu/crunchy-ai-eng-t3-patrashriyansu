@@ -1,1 +1,9 @@
-# crunchy-ai-eng-t3-patrashriyansu
+# T3 · Python reference RAG
+
+Variant digit: 6. This application answers questions using public Python standard-library API docstrings. The included corpus contains 123 module documents generated from Python 3.14. The Python documentation is distributed under the PSF license. Rebuild with `python build_corpus.py` if desired.
+
+Install `requirements.txt` in a virtual environment. Run `python rag.py "Which JSON function parses a string?"`. The first run downloads the public MiniLM embedding model and SmolLM2-135M-Instruct. Set `EMBED_MODEL` and `LANG_MODEL` to local model directories for offline use. Run `python evaluate.py` for the full evaluation.
+
+Chunks use 700 characters with 120-character overlap to retain API descriptions near boundaries. FAISS searches normalized embeddings by inner product. The evaluation tests three prompt versions against the same questions and reports document hit rate, keyword-based answer quality, refusal rate, latency and local API cost. Keyword matching can miss paraphrases and can count a wrong answer that happens to mention the expected name.
+
+The local model is small and may hallucinate. The refusal filter is a limited heuristic. See EVAL.md for measured results and limitations.

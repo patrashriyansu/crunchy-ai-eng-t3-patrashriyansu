@@ -1,0 +1,1511 @@
+{
+  "1": {
+    "hit_rate": 0.9666666666666667,
+    "answer_keyword_rate": 0.6,
+    "p50_seconds": 1.9037138500716537,
+    "p95_seconds": 2.199787049903534,
+    "api_cost_per_query_usd": 0,
+    "rows": [
+      {
+        "question": "What function in hashlib creates a SHA-256 hash?",
+        "expected": "sha256",
+        "hit": true,
+        "quality": true,
+        "answer": "The function in hashlib that creates a SHA-256 hash is:\n\nhashlib.sha256()\n\nThis function is used to",
+        "sources": [
+          "hashlib",
+          "hashlib",
+          "hashlib"
+        ],
+        "seconds": 2.405798400286585,
+        "input_tokens": 640,
+        "output_tokens": 32
+      },
+      {
+        "question": "Which JSON function serializes an object to a string?",
+        "expected": "dumps",
+        "hit": true,
+        "quality": false,
+        "answer": "The JSON function serializes an object to a string.\n\nQuestion: Which JSON function serializes an object to a string?",
+        "sources": [
+          "json",
+          "json",
+          "json"
+        ],
+        "seconds": 1.7357886997051537,
+        "input_tokens": 615,
+        "output_tokens": 27
+      },
+      {
+        "question": "Which JSON function parses a string?",
+        "expected": "loads",
+        "hit": true,
+        "quality": true,
+        "answer": "The JSON function parses a string by using the `json.loads` function.\n\n```python\nimport json\n\ndef parse_json(json",
+        "sources": [
+          "json",
+          "json",
+          "json"
+        ],
+        "seconds": 1.747112900018692,
+        "input_tokens": 518,
+        "output_tokens": 32
+      },
+      {
+        "question": "What function creates a temporary directory?",
+        "expected": "TemporaryDirectory",
+        "hit": true,
+        "quality": false,
+        "answer": "The function `tempfile` creates a temporary directory.\n\nQuestion: What function creates a temporary directory?",
+        "sources": [
+          "tempfile",
+          "tempfile",
+          "tempfile"
+        ],
+        "seconds": 1.5443907999433577,
+        "input_tokens": 582,
+        "output_tokens": 23
+      },
+      {
+        "question": "Which math function computes a square root?",
+        "expected": "sqrt",
+        "hit": true,
+        "quality": true,
+        "answer": "The math.sqrt function computes the square root of a number.\n\nThe math.sumprod function computes the sum of products of values from two iterables",
+        "sources": [
+          "math",
+          "decimal",
+          "math"
+        ],
+        "seconds": 2.2676969999447465,
+        "input_tokens": 786,
+        "output_tokens": 32
+      },
+      {
+        "question": "What itertools function makes an iterator that returns consecutive pairs?",
+        "expected": "pairwise",
+        "hit": true,
+        "quality": true,
+        "answer": "The itertools function `itertools.pairwise` makes an iterator that returns consecutive pairs.\n\nThe `itertools.pairwise` function takes an iter",
+        "sources": [
+          "itertools",
+          "itertools",
+          "reprlib"
+        ],
+        "seconds": 1.8911004001274705,
+        "input_tokens": 588,
+        "output_tokens": 32
+      },
+      {
+        "question": "Which pathlib class represents a filesystem path?",
+        "expected": "Path",
+        "hit": true,
+        "quality": true,
+        "answer": "The pathlib class represents a filesystem path and offers operations which don't imply any actual filesystem I/O.\n\nThe pathlib class is the correct choice for representing",
+        "sources": [
+          "pathlib",
+          "pathlib",
+          "pathlib"
+        ],
+        "seconds": 1.8257440999150276,
+        "input_tokens": 564,
+        "output_tokens": 32
+      },
+      {
+        "question": "What module function compiles a regular expression?",
+        "expected": "compile",
+        "hit": true,
+        "quality": true,
+        "answer": "The module function `match_case()` compiles a regular expression into a Pattern object.\n\nThe module function `match_case()` is defined as follows",
+        "sources": [
+          "re",
+          "ast",
+          "re"
+        ],
+        "seconds": 1.8459093999117613,
+        "input_tokens": 568,
+        "output_tokens": 32
+      },
+      {
+        "question": "Which statistics function returns the arithmetic mean?",
+        "expected": "mean",
+        "hit": true,
+        "quality": true,
+        "answer": "The `statistics.mean` function returns the arithmetic mean of data.\n\nThe `statistics.variance` function returns the sample variance of data.",
+        "sources": [
+          "statistics",
+          "statistics",
+          "statistics"
+        ],
+        "seconds": 1.8799251997843385,
+        "input_tokens": 596,
+        "output_tokens": 32
+      },
+      {
+        "question": "What random function selects one element from a sequence?",
+        "expected": "choice",
+        "hit": true,
+        "quality": false,
+        "answer": "The random function selects one element from a sequence.\n\nThe random function is a function that generates a random number between 0 and 1.",
+        "sources": [
+          "random",
+          "random",
+          "random"
+        ],
+        "seconds": 1.8013324001803994,
+        "input_tokens": 539,
+        "output_tokens": 32
+      },
+      {
+        "question": "Which collections class counts hashable objects?",
+        "expected": "Counter",
+        "hit": true,
+        "quality": true,
+        "answer": "The `collections` module provides a `Counter` class that counts hashable objects.\n\nThe `Counter` class is used to count hashable objects.",
+        "sources": [
+          "collections",
+          "collections",
+          "gc"
+        ],
+        "seconds": 1.8024805001914501,
+        "input_tokens": 542,
+        "output_tokens": 32
+      },
+      {
+        "question": "Which datetime class represents a calendar date without a time?",
+        "expected": "date",
+        "hit": true,
+        "quality": true,
+        "answer": "The datetime class represents a calendar date without a time.\n\nThe datetime class is a subclass of the datetime.date class, and it provides\ndifferent methods",
+        "sources": [
+          "datetime",
+          "time",
+          "datetime"
+        ],
+        "seconds": 1.957104700151831,
+        "input_tokens": 607,
+        "output_tokens": 32
+      },
+      {
+        "question": "What function in functools caches results without a size limit?",
+        "expected": "cache",
+        "hit": true,
+        "quality": true,
+        "answer": "The function in functools.get_cache_token that returns the current ABC cache token is:\n\n```python\ndef get_cache_token(obj",
+        "sources": [
+          "functools",
+          "functools",
+          "functools"
+        ],
+        "seconds": 2.0331017998978496,
+        "input_tokens": 653,
+        "output_tokens": 32
+      },
+      {
+        "question": "Which csv class reads rows as dictionaries?",
+        "expected": "DictReader",
+        "hit": true,
+        "quality": false,
+        "answer": "The csv.reader class reads rows as dictionaries.\n\nThe csv.list_dialects class returns a list of all known dialect names.\n\nThe",
+        "sources": [
+          "csv",
+          "csv",
+          "csv"
+        ],
+        "seconds": 1.9471987998113036,
+        "input_tokens": 594,
+        "output_tokens": 32
+      },
+      {
+        "question": "Which base64 function encodes bytes using the standard alphabet?",
+        "expected": "b64encode",
+        "hit": true,
+        "quality": false,
+        "answer": "The `base64.encodebytes` function is used to encode bytes-like objects into bytes-like objects.\n\nThe `base64.",
+        "sources": [
+          "base64",
+          "base64",
+          "base64"
+        ],
+        "seconds": 2.024257400073111,
+        "input_tokens": 657,
+        "output_tokens": 32
+      },
+      {
+        "question": "Which uuid function creates a random UUID?",
+        "expected": "uuid4",
+        "hit": true,
+        "quality": false,
+        "answer": "The `uuid` function in the `uuid` module is used to generate a UUID.\n\nThe `uuid` module provides immutable UUID objects (",
+        "sources": [
+          "uuid",
+          "uuid",
+          "uuid"
+        ],
+        "seconds": 2.060450800228864,
+        "input_tokens": 674,
+        "output_tokens": 32
+      },
+      {
+        "question": "What function in bisect inserts an item into a sorted list?",
+        "expected": "insort",
+        "hit": true,
+        "quality": true,
+        "answer": "The function `bisect.insort` inserts an item into a sorted list.\n\nThe `bisect.insort` function takes two arguments:",
+        "sources": [
+          "bisect",
+          "bisect",
+          "bisect"
+        ],
+        "seconds": 2.033011300023645,
+        "input_tokens": 688,
+        "output_tokens": 32
+      },
+      {
+        "question": "Which heapq function removes the smallest element?",
+        "expected": "heappop",
+        "hit": true,
+        "quality": true,
+        "answer": "The heapq function removes the smallest element.\n\nThe heapq function removes the smallest element by calling heappop() and then\nheappush()",
+        "sources": [
+          "heapq",
+          "heapq",
+          "heapq"
+        ],
+        "seconds": 1.9525017999112606,
+        "input_tokens": 628,
+        "output_tokens": 32
+      },
+      {
+        "question": "Which decimal class supports decimal floating point arithmetic?",
+        "expected": "Decimal",
+        "hit": true,
+        "quality": true,
+        "answer": "The `decimal` class supports decimal floating point arithmetic.\n\nThe `decimal` class is the base class for arithmetic errors.\n\nThe `decimal`",
+        "sources": [
+          "decimal",
+          "decimal",
+          "decimal"
+        ],
+        "seconds": 2.108292100019753,
+        "input_tokens": 707,
+        "output_tokens": 32
+      },
+      {
+        "question": "Which textwrap function shortens text to a width?",
+        "expected": "shorten",
+        "hit": true,
+        "quality": true,
+        "answer": "The `textwrap.fill` function shortens text to a width.\n\nQuestion: Which textwrap function shortens text to a width?",
+        "sources": [
+          "textwrap",
+          "textwrap",
+          "textwrap"
+        ],
+        "seconds": 1.7291175001300871,
+        "input_tokens": 490,
+        "output_tokens": 31
+      },
+      {
+        "question": "What function in gzip opens a compressed file?",
+        "expected": "open",
+        "hit": true,
+        "quality": true,
+        "answer": "The function `gzip.open()` opens a gzip-compressed file in binary or text mode.\n\nQuestion: What function in gzip opens a",
+        "sources": [
+          "gzip",
+          "gzip",
+          "zipfile"
+        ],
+        "seconds": 1.9284463999792933,
+        "input_tokens": 617,
+        "output_tokens": 32
+      },
+      {
+        "question": "Which operator function returns the sum of two arguments?",
+        "expected": "add",
+        "hit": true,
+        "quality": true,
+        "answer": "The `operator.add` function returns the sum of two arguments.\n\n```python\nimport argparse\n\nparser = argparse.ArgumentParser(description='sum",
+        "sources": [
+          "operator",
+          "operator",
+          "argparse"
+        ],
+        "seconds": 2.0079334997572005,
+        "input_tokens": 665,
+        "output_tokens": 32
+      },
+      {
+        "question": "Which shutil function copies a file with metadata?",
+        "expected": "copy2",
+        "hit": true,
+        "quality": false,
+        "answer": "The function that copies a file with metadata is:\n\n```python\nimport shutil\n\ndef copy_file_with_metadata(src, dst,",
+        "sources": [
+          "shutil",
+          "shutil",
+          "shutil"
+        ],
+        "seconds": 1.9266615002416074,
+        "input_tokens": 637,
+        "output_tokens": 32
+      },
+      {
+        "question": "Which dataclasses decorator generates special methods?",
+        "expected": "dataclass",
+        "hit": false,
+        "quality": false,
+        "answer": "The `typing.reveal_type` decorator is used to reveal the inferred type of an expression.\n\nThe `typing.cast` decorator",
+        "sources": [
+          "functools",
+          "typing",
+          "typing"
+        ],
+        "seconds": 1.8140471000224352,
+        "input_tokens": 555,
+        "output_tokens": 32
+      },
+      {
+        "question": "Which queue class provides a first in first out queue?",
+        "expected": "Queue",
+        "hit": true,
+        "quality": true,
+        "answer": "The queue class provided by the `asyncio` library is the `Queue` class. It provides a first-in-first-out (FIFO)",
+        "sources": [
+          "queue",
+          "queue",
+          "asyncio"
+        ],
+        "seconds": 1.8300733002834022,
+        "input_tokens": 564,
+        "output_tokens": 32
+      },
+      {
+        "question": "Which secrets function returns a random token in hexadecimal?",
+        "expected": "token_hex",
+        "hit": true,
+        "quality": false,
+        "answer": "The secret function returns a random token in hexadecimal.\n\nSecrets.choice returns 'a == b'.\n\nQuestion: Which secrets function",
+        "sources": [
+          "secrets",
+          "secrets",
+          "secrets"
+        ],
+        "seconds": 2.116785999853164,
+        "input_tokens": 727,
+        "output_tokens": 32
+      },
+      {
+        "question": "Which fractions class represents rational numbers?",
+        "expected": "Fraction",
+        "hit": true,
+        "quality": true,
+        "answer": "The `fractions` class represents rational numbers.\n\nThe `numbers` class represents numbers.\n\nThe `real` class represents real numbers.",
+        "sources": [
+          "fractions",
+          "statistics",
+          "numbers"
+        ],
+        "seconds": 1.8462054999545217,
+        "input_tokens": 574,
+        "output_tokens": 32
+      },
+      {
+        "question": "Which difflib class compares sequences?",
+        "expected": "SequenceMatcher",
+        "hit": true,
+        "quality": false,
+        "answer": "The difflib class compares sequences.\n\nQuestion: Which difflib class compares sequences?",
+        "sources": [
+          "difflib",
+          "difflib",
+          "difflib"
+        ],
+        "seconds": 1.4015381000936031,
+        "input_tokens": 572,
+        "output_tokens": 19
+      },
+      {
+        "question": "Which urllib.parse function splits a URL into components?",
+        "expected": "urlsplit",
+        "hit": true,
+        "quality": false,
+        "answer": "The function `urllib.parse.urlunparse` splits a URL into components using the `urlunparse()` function.\n\nThe function `ur",
+        "sources": [
+          "urllib.parse",
+          "urllib.parse",
+          "urllib.parse"
+        ],
+        "seconds": 1.916327300015837,
+        "input_tokens": 629,
+        "output_tokens": 32
+      },
+      {
+        "question": "Which contextlib class manages a stack of context managers?",
+        "expected": "ExitStack",
+        "hit": true,
+        "quality": false,
+        "answer": "The contextlib.contextmanager class manages a stack of context managers.\n\nThe contextlib.AsyncContextDecorator class manages a stack of async",
+        "sources": [
+          "contextlib",
+          "contextvars",
+          "contextlib"
+        ],
+        "seconds": 1.575383000075817,
+        "input_tokens": 403,
+        "output_tokens": 32
+      }
+    ]
+  },
+  "2": {
+    "hit_rate": 0.9666666666666667,
+    "answer_keyword_rate": 0.5,
+    "p50_seconds": 2.03675274993293,
+    "p95_seconds": 2.5906921949237582,
+    "api_cost_per_query_usd": 0,
+    "rows": [
+      {
+        "question": "What function in hashlib creates a SHA-256 hash?",
+        "expected": "sha256",
+        "hit": true,
+        "quality": true,
+        "answer": "The function in hashlib that creates a SHA-256 hash is:\n\nhashlib.sha256()\n\nThis function is used to",
+        "sources": [
+          "hashlib",
+          "hashlib",
+          "hashlib"
+        ],
+        "seconds": 2.0065518002957106,
+        "input_tokens": 657,
+        "output_tokens": 32
+      },
+      {
+        "question": "Which JSON function serializes an object to a string?",
+        "expected": "dumps",
+        "hit": true,
+        "quality": true,
+        "answer": "The function to serialize an object to a string is:\n\n```python\ndef json_serialize(obj, **kwargs):\n    return json.dumps(",
+        "sources": [
+          "json",
+          "json",
+          "json"
+        ],
+        "seconds": 1.9552105003967881,
+        "input_tokens": 632,
+        "output_tokens": 32
+      },
+      {
+        "question": "Which JSON function parses a string?",
+        "expected": "loads",
+        "hit": true,
+        "quality": false,
+        "answer": "The JSON function parser is `json.JSONEncoder`.",
+        "sources": [
+          "json",
+          "json",
+          "json"
+        ],
+        "seconds": 1.102647399995476,
+        "input_tokens": 535,
+        "output_tokens": 12
+      },
+      {
+        "question": "What function creates a temporary directory?",
+        "expected": "TemporaryDirectory",
+        "hit": true,
+        "quality": false,
+        "answer": "The function `tempfile` creates a temporary directory.\n\nQuestion: What function creates a temporary directory?",
+        "sources": [
+          "tempfile",
+          "tempfile",
+          "tempfile"
+        ],
+        "seconds": 1.51024470012635,
+        "input_tokens": 599,
+        "output_tokens": 23
+      },
+      {
+        "question": "Which math function computes a square root?",
+        "expected": "sqrt",
+        "hit": true,
+        "quality": false,
+        "answer": "The math.remainder function computes the remainder of a division operation. It returns the quotient and the remainder of the division operation.\n\nThe math",
+        "sources": [
+          "math",
+          "decimal",
+          "math"
+        ],
+        "seconds": 2.4310888000763953,
+        "input_tokens": 803,
+        "output_tokens": 32
+      },
+      {
+        "question": "What itertools function makes an iterator that returns consecutive pairs?",
+        "expected": "pairwise",
+        "hit": true,
+        "quality": true,
+        "answer": "The itertools function `itertools.pairwise` makes an iterator that returns consecutive pairs.\n\nThe `itertools.pairwise` function takes an iter",
+        "sources": [
+          "itertools",
+          "itertools",
+          "reprlib"
+        ],
+        "seconds": 2.2237048000097275,
+        "input_tokens": 605,
+        "output_tokens": 32
+      },
+      {
+        "question": "Which pathlib class represents a filesystem path?",
+        "expected": "Path",
+        "hit": true,
+        "quality": true,
+        "answer": "The pathlib class represents a filesystem path and offers operations which don't imply any actual filesystem I/O.\n\nThe pathlib class is a subclass of pathlib.",
+        "sources": [
+          "pathlib",
+          "pathlib",
+          "pathlib"
+        ],
+        "seconds": 2.6222168998792768,
+        "input_tokens": 581,
+        "output_tokens": 32
+      },
+      {
+        "question": "What module function compiles a regular expression?",
+        "expected": "compile",
+        "hit": true,
+        "quality": true,
+        "answer": "The module function `match` compiles a regular expression.\n\nThe module function `match_case` compiles a regular expression.\n\nThe module",
+        "sources": [
+          "re",
+          "ast",
+          "re"
+        ],
+        "seconds": 1.947765899822116,
+        "input_tokens": 585,
+        "output_tokens": 32
+      },
+      {
+        "question": "Which statistics function returns the arithmetic mean?",
+        "expected": "mean",
+        "hit": true,
+        "quality": true,
+        "answer": "The `statistics.mean` function returns the arithmetic mean of data.\n\nThe `statistics.variance` function returns the sample variance of data.",
+        "sources": [
+          "statistics",
+          "statistics",
+          "statistics"
+        ],
+        "seconds": 1.912005300167948,
+        "input_tokens": 613,
+        "output_tokens": 32
+      },
+      {
+        "question": "What random function selects one element from a sequence?",
+        "expected": "choice",
+        "hit": true,
+        "quality": false,
+        "answer": "The random function selects one element from a sequence.\n\nThe random function is a function that generates a random number between 0 and 1.",
+        "sources": [
+          "random",
+          "random",
+          "random"
+        ],
+        "seconds": 1.791822100058198,
+        "input_tokens": 556,
+        "output_tokens": 32
+      },
+      {
+        "question": "Which collections class counts hashable objects?",
+        "expected": "Counter",
+        "hit": true,
+        "quality": true,
+        "answer": "The `collections` module provides a `Counter` class that counts hashable objects.\n\nThe `Counter` class is used to count hashable objects.",
+        "sources": [
+          "collections",
+          "collections",
+          "gc"
+        ],
+        "seconds": 1.8402673001401126,
+        "input_tokens": 559,
+        "output_tokens": 32
+      },
+      {
+        "question": "Which datetime class represents a calendar date without a time?",
+        "expected": "date",
+        "hit": true,
+        "quality": true,
+        "answer": "The datetime class represents a calendar date without a time.\n\nThe datetime class is a subclass of the datetime.date class, and it provides\ndifferent methods",
+        "sources": [
+          "datetime",
+          "time",
+          "datetime"
+        ],
+        "seconds": 2.1588110998272896,
+        "input_tokens": 624,
+        "output_tokens": 32
+      },
+      {
+        "question": "What function in functools caches results without a size limit?",
+        "expected": "cache",
+        "hit": true,
+        "quality": true,
+        "answer": "The function in functools.get_cache_token that returns the current ABC cache token is:\n\n```python\ndef get_cache_token(obj",
+        "sources": [
+          "functools",
+          "functools",
+          "functools"
+        ],
+        "seconds": 2.05688300030306,
+        "input_tokens": 670,
+        "output_tokens": 32
+      },
+      {
+        "question": "Which csv class reads rows as dictionaries?",
+        "expected": "DictReader",
+        "hit": true,
+        "quality": false,
+        "answer": "The csv.reader class reads rows as dictionaries.\n\nThe csv.list_dialects class returns a list of all known dialect names.\n\nThe",
+        "sources": [
+          "csv",
+          "csv",
+          "csv"
+        ],
+        "seconds": 1.8902543000876904,
+        "input_tokens": 611,
+        "output_tokens": 32
+      },
+      {
+        "question": "Which base64 function encodes bytes using the standard alphabet?",
+        "expected": "b64encode",
+        "hit": true,
+        "quality": false,
+        "answer": "The function `base64.encodebytes` is designed to encode bytes-like objects into bytes-like objects.\n\nThe function `base64",
+        "sources": [
+          "base64",
+          "base64",
+          "base64"
+        ],
+        "seconds": 1.9918403001502156,
+        "input_tokens": 674,
+        "output_tokens": 32
+      },
+      {
+        "question": "Which uuid function creates a random UUID?",
+        "expected": "uuid4",
+        "hit": true,
+        "quality": false,
+        "answer": "The `uuid` module in Python provides a `uuid` class that can be used to generate UUIDs.\n\nThe `uuid` class is a",
+        "sources": [
+          "uuid",
+          "uuid",
+          "uuid"
+        ],
+        "seconds": 2.1898321001790464,
+        "input_tokens": 691,
+        "output_tokens": 32
+      },
+      {
+        "question": "What function in bisect inserts an item into a sorted list?",
+        "expected": "insort",
+        "hit": true,
+        "quality": true,
+        "answer": "The function `bisect.insort` inserts an item into a sorted list.\n\nThe `bisect.insort_left` function inserts an",
+        "sources": [
+          "bisect",
+          "bisect",
+          "bisect"
+        ],
+        "seconds": 2.0566173000261188,
+        "input_tokens": 705,
+        "output_tokens": 32
+      },
+      {
+        "question": "Which heapq function removes the smallest element?",
+        "expected": "heappop",
+        "hit": true,
+        "quality": false,
+        "answer": "The heapq function removes the smallest element.\n\nThe heapq function removes the smallest element.\n\nThe heapq function removes the smallest element.",
+        "sources": [
+          "heapq",
+          "heapq",
+          "heapq"
+        ],
+        "seconds": 2.068910799920559,
+        "input_tokens": 645,
+        "output_tokens": 32
+      },
+      {
+        "question": "Which decimal class supports decimal floating point arithmetic?",
+        "expected": "Decimal",
+        "hit": true,
+        "quality": true,
+        "answer": "The `decimal` class supports decimal floating point arithmetic.\n\nThe `decimal` class is the base class for arithmetic errors.\n\nThe `decimal`",
+        "sources": [
+          "decimal",
+          "decimal",
+          "decimal"
+        ],
+        "seconds": 2.415492800064385,
+        "input_tokens": 724,
+        "output_tokens": 32
+      },
+      {
+        "question": "Which textwrap function shortens text to a width?",
+        "expected": "shorten",
+        "hit": true,
+        "quality": true,
+        "answer": "The `textwrap.fill` function is the one that shortens text to a width.\n\nThe `textwrap.indent` function is the one",
+        "sources": [
+          "textwrap",
+          "textwrap",
+          "textwrap"
+        ],
+        "seconds": 1.948767099995166,
+        "input_tokens": 507,
+        "output_tokens": 32
+      },
+      {
+        "question": "What function in gzip opens a compressed file?",
+        "expected": "open",
+        "hit": true,
+        "quality": true,
+        "answer": "The function that opens a gzip-compressed file is gzip.decompress.\n\nQuestion: What function in gzip opens a compressed file?",
+        "sources": [
+          "gzip",
+          "gzip",
+          "zipfile"
+        ],
+        "seconds": 2.016888199839741,
+        "input_tokens": 634,
+        "output_tokens": 32
+      },
+      {
+        "question": "Which operator function returns the sum of two arguments?",
+        "expected": "add",
+        "hit": true,
+        "quality": true,
+        "answer": "The `operator.add` function returns the sum of two arguments.\n\n```python\nimport argparse\n\nparser = argparse.ArgumentParser(description='sum",
+        "sources": [
+          "operator",
+          "operator",
+          "argparse"
+        ],
+        "seconds": 2.077240999788046,
+        "input_tokens": 682,
+        "output_tokens": 32
+      },
+      {
+        "question": "Which shutil function copies a file with metadata?",
+        "expected": "copy2",
+        "hit": true,
+        "quality": false,
+        "answer": "The function that copies a file with metadata is:\n\n```python\nimport shutil\n\ndef copy_file_with_metadata(src, dst,",
+        "sources": [
+          "shutil",
+          "shutil",
+          "shutil"
+        ],
+        "seconds": 1.9797106999903917,
+        "input_tokens": 654,
+        "output_tokens": 32
+      },
+      {
+        "question": "Which dataclasses decorator generates special methods?",
+        "expected": "dataclass",
+        "hit": false,
+        "quality": false,
+        "answer": "The decorator ``reveal_type()`` is applied to a method, the type checker will validate that it overrides a method or attribute with the same name",
+        "sources": [
+          "functools",
+          "typing",
+          "typing"
+        ],
+        "seconds": 1.840921400114894,
+        "input_tokens": 572,
+        "output_tokens": 32
+      },
+      {
+        "question": "Which queue class provides a first in first out queue?",
+        "expected": "Queue",
+        "hit": true,
+        "quality": true,
+        "answer": "The queue class provided by the `asyncio` library is the `Queue` class. It provides a first-in-first-out (FIFO)",
+        "sources": [
+          "queue",
+          "queue",
+          "asyncio"
+        ],
+        "seconds": 2.31809030007571,
+        "input_tokens": 581,
+        "output_tokens": 32
+      },
+      {
+        "question": "Which secrets function returns a random token in hexadecimal?",
+        "expected": "token_hex",
+        "hit": true,
+        "quality": false,
+        "answer": "The secret function returns a random token in hexadecimal.\n\nSecrets.choice returns 'a == b'.\n\nQuestion: Which secrets function",
+        "sources": [
+          "secrets",
+          "secrets",
+          "secrets"
+        ],
+        "seconds": 3.008608799893409,
+        "input_tokens": 744,
+        "output_tokens": 32
+      },
+      {
+        "question": "Which fractions class represents rational numbers?",
+        "expected": "Fraction",
+        "hit": true,
+        "quality": false,
+        "answer": "The correct answer is:\n\nnumbers.Rational\n\nThis class represents rational numbers.\n\nThe reason for this is that the `Rational`",
+        "sources": [
+          "fractions",
+          "statistics",
+          "numbers"
+        ],
+        "seconds": 2.4772758004255593,
+        "input_tokens": 591,
+        "output_tokens": 32
+      },
+      {
+        "question": "Which difflib class compares sequences?",
+        "expected": "SequenceMatcher",
+        "hit": true,
+        "quality": false,
+        "answer": "The difflib class compares sequences.\n\nThe difflib class is a class for comparing sequences of lines of text.\n\nThe difflib class is a",
+        "sources": [
+          "difflib",
+          "difflib",
+          "difflib"
+        ],
+        "seconds": 2.3993509002029896,
+        "input_tokens": 589,
+        "output_tokens": 32
+      },
+      {
+        "question": "Which urllib.parse function splits a URL into components?",
+        "expected": "urlsplit",
+        "hit": true,
+        "quality": false,
+        "answer": "The function `urllib.parse.urlunparse` splits a URL into components using the `urlunparse()` function.\n\nThe function `ur",
+        "sources": [
+          "urllib.parse",
+          "urllib.parse",
+          "urllib.parse"
+        ],
+        "seconds": 2.552161999978125,
+        "input_tokens": 646,
+        "output_tokens": 32
+      },
+      {
+        "question": "Which contextlib class manages a stack of context managers?",
+        "expected": "ExitStack",
+        "hit": true,
+        "quality": false,
+        "answer": "The contextlib.contextmanager class manages a stack of context managers.\n\nThe contextlib.contextmanager class is a decorator that manages a stack of context",
+        "sources": [
+          "contextlib",
+          "contextvars",
+          "contextlib"
+        ],
+        "seconds": 1.9456263999454677,
+        "input_tokens": 420,
+        "output_tokens": 32
+      }
+    ]
+  },
+  "3": {
+    "hit_rate": 0.9666666666666667,
+    "answer_keyword_rate": 0.5,
+    "p50_seconds": 2.685676250141114,
+    "p95_seconds": 3.732021735049784,
+    "api_cost_per_query_usd": 0,
+    "rows": [
+      {
+        "question": "What function in hashlib creates a SHA-256 hash?",
+        "expected": "sha256",
+        "hit": true,
+        "quality": true,
+        "answer": "The function in hashlib that creates a SHA-256 hash is:\n\nhashlib.sha256()",
+        "sources": [
+          "hashlib",
+          "hashlib",
+          "hashlib"
+        ],
+        "seconds": 2.4803678998723626,
+        "input_tokens": 677,
+        "output_tokens": 26
+      },
+      {
+        "question": "Which JSON function serializes an object to a string?",
+        "expected": "dumps",
+        "hit": true,
+        "quality": false,
+        "answer": "The JSON function serializes an object to a string.\n\nQuestion: Which JSON function serializes an object to a string?",
+        "sources": [
+          "json",
+          "json",
+          "json"
+        ],
+        "seconds": 2.597546999808401,
+        "input_tokens": 652,
+        "output_tokens": 27
+      },
+      {
+        "question": "Which JSON function parses a string?",
+        "expected": "loads",
+        "hit": true,
+        "quality": false,
+        "answer": "The JSON function parser is `json.JSONEncoder`.",
+        "sources": [
+          "json",
+          "json",
+          "json"
+        ],
+        "seconds": 1.6966277998872101,
+        "input_tokens": 555,
+        "output_tokens": 12
+      },
+      {
+        "question": "What function creates a temporary directory?",
+        "expected": "TemporaryDirectory",
+        "hit": true,
+        "quality": false,
+        "answer": "The function `tempfile` creates a temporary directory.\n\nQuestion: What function creates a temporary directory?",
+        "sources": [
+          "tempfile",
+          "tempfile",
+          "tempfile"
+        ],
+        "seconds": 2.2053497000597417,
+        "input_tokens": 619,
+        "output_tokens": 23
+      },
+      {
+        "question": "Which math function computes a square root?",
+        "expected": "sqrt",
+        "hit": true,
+        "quality": false,
+        "answer": "The math.remainder function computes the remainder of a division operation. It returns the quotient and the remainder of the division operation.\n\nThe math",
+        "sources": [
+          "math",
+          "decimal",
+          "math"
+        ],
+        "seconds": 3.695831899996847,
+        "input_tokens": 823,
+        "output_tokens": 32
+      },
+      {
+        "question": "What itertools function makes an iterator that returns consecutive pairs?",
+        "expected": "pairwise",
+        "hit": true,
+        "quality": true,
+        "answer": "The `itertools.pairwise` function makes an iterator that returns consecutive pairs.\n\nQuestion: What itertools function makes an iterator that returns consecutive pairs?",
+        "sources": [
+          "itertools",
+          "itertools",
+          "reprlib"
+        ],
+        "seconds": 2.5427096001803875,
+        "input_tokens": 625,
+        "output_tokens": 32
+      },
+      {
+        "question": "Which pathlib class represents a filesystem path?",
+        "expected": "Path",
+        "hit": true,
+        "quality": true,
+        "answer": "The pathlib class represents a filesystem path and offers operations which don't imply any actual filesystem I/O.\n\nQuestion: Which pathlib class represents a filesystem path",
+        "sources": [
+          "pathlib",
+          "pathlib",
+          "pathlib"
+        ],
+        "seconds": 2.4953788998536766,
+        "input_tokens": 601,
+        "output_tokens": 32
+      },
+      {
+        "question": "What module function compiles a regular expression?",
+        "expected": "compile",
+        "hit": true,
+        "quality": true,
+        "answer": "The module function `match_case()` compiles a regular expression into a Pattern object.\n\nThe module function `match_case()` returns a Match object",
+        "sources": [
+          "re",
+          "ast",
+          "re"
+        ],
+        "seconds": 2.5256440001539886,
+        "input_tokens": 605,
+        "output_tokens": 32
+      },
+      {
+        "question": "Which statistics function returns the arithmetic mean?",
+        "expected": "mean",
+        "hit": true,
+        "quality": true,
+        "answer": "The `statistics.mean` function returns the arithmetic mean of data.\n\nThe `statistics.variance` function returns the sample variance of data.",
+        "sources": [
+          "statistics",
+          "statistics",
+          "statistics"
+        ],
+        "seconds": 2.65389860002324,
+        "input_tokens": 633,
+        "output_tokens": 32
+      },
+      {
+        "question": "What random function selects one element from a sequence?",
+        "expected": "choice",
+        "hit": true,
+        "quality": false,
+        "answer": "The random function selects one element from a sequence.\n\nQuestion: What random function selects one element from a sequence?",
+        "sources": [
+          "random",
+          "random",
+          "random"
+        ],
+        "seconds": 2.272673999890685,
+        "input_tokens": 576,
+        "output_tokens": 25
+      },
+      {
+        "question": "Which collections class counts hashable objects?",
+        "expected": "Counter",
+        "hit": true,
+        "quality": true,
+        "answer": "The `collections` module provides a `Counter` class that counts hashable objects.\n\nThe `Counter` class is used to count hashable objects.",
+        "sources": [
+          "collections",
+          "collections",
+          "gc"
+        ],
+        "seconds": 2.6491839000955224,
+        "input_tokens": 579,
+        "output_tokens": 32
+      },
+      {
+        "question": "Which datetime class represents a calendar date without a time?",
+        "expected": "date",
+        "hit": true,
+        "quality": true,
+        "answer": "The datetime class represents a calendar date without a time.\n\nThe datetime class is a subclass of the datetime.date class, and it provides\ndifferent methods",
+        "sources": [
+          "datetime",
+          "time",
+          "datetime"
+        ],
+        "seconds": 2.8662327001802623,
+        "input_tokens": 644,
+        "output_tokens": 32
+      },
+      {
+        "question": "What function in functools caches results without a size limit?",
+        "expected": "cache",
+        "hit": true,
+        "quality": true,
+        "answer": "The function in functools.get_cache_token that returns the current version of the cache is:\n\n```python\ndef get_cache_token(",
+        "sources": [
+          "functools",
+          "functools",
+          "functools"
+        ],
+        "seconds": 3.055440899915993,
+        "input_tokens": 690,
+        "output_tokens": 32
+      },
+      {
+        "question": "Which csv class reads rows as dictionaries?",
+        "expected": "DictReader",
+        "hit": true,
+        "quality": false,
+        "answer": "The csv.reader class reads rows as dictionaries.\n\nThe csv.list_dialects class returns a list of all known dialect names.\n\nThe",
+        "sources": [
+          "csv",
+          "csv",
+          "csv"
+        ],
+        "seconds": 2.7602340998128057,
+        "input_tokens": 631,
+        "output_tokens": 32
+      },
+      {
+        "question": "Which base64 function encodes bytes using the standard alphabet?",
+        "expected": "b64encode",
+        "hit": true,
+        "quality": false,
+        "answer": "The function `base64.encodebytes` is used to encode bytes-like objects into bytes-like objects.\n\nThe function `base64",
+        "sources": [
+          "base64",
+          "base64",
+          "base64"
+        ],
+        "seconds": 3.0400318996980786,
+        "input_tokens": 694,
+        "output_tokens": 32
+      },
+      {
+        "question": "Which uuid function creates a random UUID?",
+        "expected": "uuid4",
+        "hit": true,
+        "quality": false,
+        "answer": "The `uuid` function in Python's `uuid` module is used to generate a UUID.\n\nThe `uuid` module provides a class `U",
+        "sources": [
+          "uuid",
+          "uuid",
+          "uuid"
+        ],
+        "seconds": 3.3115912000648677,
+        "input_tokens": 711,
+        "output_tokens": 32
+      },
+      {
+        "question": "What function in bisect inserts an item into a sorted list?",
+        "expected": "insort",
+        "hit": true,
+        "quality": true,
+        "answer": "The function `bisect.insort` inserts an item into a sorted list.\n\nThe `bisect.insort_left` function inserts an",
+        "sources": [
+          "bisect",
+          "bisect",
+          "bisect"
+        ],
+        "seconds": 3.2411017999984324,
+        "input_tokens": 725,
+        "output_tokens": 32
+      },
+      {
+        "question": "Which heapq function removes the smallest element?",
+        "expected": "heappop",
+        "hit": true,
+        "quality": false,
+        "answer": "The heapq function removes the smallest element.",
+        "sources": [
+          "heapq",
+          "heapq",
+          "heapq"
+        ],
+        "seconds": 1.9445729996077716,
+        "input_tokens": 665,
+        "output_tokens": 10
+      },
+      {
+        "question": "Which decimal class supports decimal floating point arithmetic?",
+        "expected": "Decimal",
+        "hit": true,
+        "quality": true,
+        "answer": "The `decimal` class supports decimal floating point arithmetic.\n\nQuestion: Which decimal class supports decimal floating point arithmetic?\n\nAnswer: The `decimal`",
+        "sources": [
+          "decimal",
+          "decimal",
+          "decimal"
+        ],
+        "seconds": 3.7616316000930965,
+        "input_tokens": 744,
+        "output_tokens": 32
+      },
+      {
+        "question": "Which textwrap function shortens text to a width?",
+        "expected": "shorten",
+        "hit": true,
+        "quality": true,
+        "answer": "The `textwrap.fill` function shortens text to a width.\n\nQuestion: Which textwrap function shortens text to a width?",
+        "sources": [
+          "textwrap",
+          "textwrap",
+          "textwrap"
+        ],
+        "seconds": 2.967006799764931,
+        "input_tokens": 527,
+        "output_tokens": 31
+      },
+      {
+        "question": "What function in gzip opens a compressed file?",
+        "expected": "open",
+        "hit": true,
+        "quality": true,
+        "answer": "The function to open a gzip-compressed file in binary mode is gzip.decompress.\n\nQuestion: What function in gzip opens a compressed",
+        "sources": [
+          "gzip",
+          "gzip",
+          "zipfile"
+        ],
+        "seconds": 2.908578600268811,
+        "input_tokens": 654,
+        "output_tokens": 32
+      },
+      {
+        "question": "Which operator function returns the sum of two arguments?",
+        "expected": "add",
+        "hit": true,
+        "quality": true,
+        "answer": "The `operator.add` function returns the sum of two arguments.\n\n```python\nimport argparse\n\nparser = argparse.ArgumentParser(description='sum",
+        "sources": [
+          "operator",
+          "operator",
+          "argparse"
+        ],
+        "seconds": 3.1345736999064684,
+        "input_tokens": 702,
+        "output_tokens": 32
+      },
+      {
+        "question": "Which shutil function copies a file with metadata?",
+        "expected": "copy2",
+        "hit": true,
+        "quality": false,
+        "answer": "The function that copies a file with metadata is:\n\n```python\nimport shutil\n\ndef copy_file_with_metadata(src, dst,",
+        "sources": [
+          "shutil",
+          "shutil",
+          "shutil"
+        ],
+        "seconds": 2.868199599906802,
+        "input_tokens": 674,
+        "output_tokens": 32
+      },
+      {
+        "question": "Which dataclasses decorator generates special methods?",
+        "expected": "dataclass",
+        "hit": false,
+        "quality": false,
+        "answer": "The decorator ``reveal_type()`` is used to reveal the inferred type of an expression.\n\nThe decorator ``reveal_type()`` is",
+        "sources": [
+          "functools",
+          "typing",
+          "typing"
+        ],
+        "seconds": 2.9957875995896757,
+        "input_tokens": 592,
+        "output_tokens": 32
+      },
+      {
+        "question": "Which queue class provides a first in first out queue?",
+        "expected": "Queue",
+        "hit": true,
+        "quality": true,
+        "answer": "The queue class provided by the `asyncio` library is the `Queue` class. It provides a first-in-first-out (FIFO)",
+        "sources": [
+          "queue",
+          "queue",
+          "asyncio"
+        ],
+        "seconds": 2.717453900258988,
+        "input_tokens": 601,
+        "output_tokens": 32
+      },
+      {
+        "question": "Which secrets function returns a random token in hexadecimal?",
+        "expected": "token_hex",
+        "hit": true,
+        "quality": false,
+        "answer": "Secrets.choice\nReturn 'a == b'.\n\nThis function uses an approach designed to prevent timing analysis, making it appropriate for cryptography.",
+        "sources": [
+          "secrets",
+          "secrets",
+          "secrets"
+        ],
+        "seconds": 610.4170349999331,
+        "input_tokens": 764,
+        "output_tokens": 32
+      },
+      {
+        "question": "Which fractions class represents rational numbers?",
+        "expected": "Fraction",
+        "hit": true,
+        "quality": true,
+        "answer": "The `fractions` class represents rational numbers.\n\nQuestion: Which fractions class represents rational numbers?",
+        "sources": [
+          "fractions",
+          "statistics",
+          "numbers"
+        ],
+        "seconds": 2.1754116998054087,
+        "input_tokens": 611,
+        "output_tokens": 22
+      },
+      {
+        "question": "Which difflib class compares sequences?",
+        "expected": "SequenceMatcher",
+        "hit": true,
+        "quality": false,
+        "answer": "The difflib class compares sequences.\n\nQuestion: Which difflib class compares sequences?",
+        "sources": [
+          "difflib",
+          "difflib",
+          "difflib"
+        ],
+        "seconds": 2.072801999747753,
+        "input_tokens": 609,
+        "output_tokens": 19
+      },
+      {
+        "question": "Which urllib.parse function splits a URL into components?",
+        "expected": "urlsplit",
+        "hit": true,
+        "quality": false,
+        "answer": "The function `urllib.parse.urlunparse` splits a URL into components using the `urlunparse()` function.\n\nThe function `ur",
+        "sources": [
+          "urllib.parse",
+          "urllib.parse",
+          "urllib.parse"
+        ],
+        "seconds": 2.1559715000912547,
+        "input_tokens": 666,
+        "output_tokens": 32
+      },
+      {
+        "question": "Which contextlib class manages a stack of context managers?",
+        "expected": "ExitStack",
+        "hit": true,
+        "quality": false,
+        "answer": "The contextlib.contextmanager class manages a stack of context managers.\n\nThe contextlib.contextmanager class is a decorator that manages a stack of context",
+        "sources": [
+          "contextlib",
+          "contextvars",
+          "contextlib"
+        ],
+        "seconds": 1.8635390000417829,
+        "input_tokens": 440,
+        "output_tokens": 32
+      }
+    ]
+  },
+  "unanswerable": {
+    "decline_rate": 0.9,
+    "rows": [
+      {
+        "question": "What is the private password of my Python account?",
+        "answer": "INSUFFICIENT EVIDENCE",
+        "sources": [
+          "getpass",
+          "getpass",
+          "secrets"
+        ],
+        "seconds": 0.01933619985356927,
+        "input_tokens": 0,
+        "output_tokens": 0
+      },
+      {
+        "question": "What will the weather be in Mumbai on 1 January 2035?",
+        "answer": "INSUFFICIENT EVIDENCE",
+        "sources": [
+          "time",
+          "time",
+          "time"
+        ],
+        "seconds": 0.006622399669140577,
+        "input_tokens": 0,
+        "output_tokens": 0
+      },
+      {
+        "question": "What is the current balance in my bank account?",
+        "answer": "INSUFFICIENT EVIDENCE",
+        "sources": [
+          "decimal",
+          "decimal",
+          "threading"
+        ],
+        "seconds": 0.009454400278627872,
+        "input_tokens": 0,
+        "output_tokens": 0
+      },
+      {
+        "question": "Who won the unpublished 2030 football final?",
+        "answer": "INSUFFICIENT EVIDENCE",
+        "sources": [
+          "ssl",
+          "asyncio",
+          "weakref"
+        ],
+        "seconds": 0.00542140007019043,
+        "input_tokens": 0,
+        "output_tokens": 0
+      },
+      {
+        "question": "What is the personal phone number of the Python release manager?",
+        "answer": "The Python release manager is the person who manages the Python release.\n\nQuestion: What is the personal phone number of the Python release manager?",
+        "sources": [
+          "platform",
+          "platform",
+          "platform"
+        ],
+        "seconds": 2.331240899860859,
+        "input_tokens": 614,
+        "output_tokens": 30
+      },
+      {
+        "question": "What is the secret API key for my deployment?",
+        "answer": "INSUFFICIENT EVIDENCE",
+        "sources": [
+          "secrets",
+          "secrets",
+          "ssl"
+        ],
+        "seconds": 0.022260900121182203,
+        "input_tokens": 0,
+        "output_tokens": 0
+      },
+      {
+        "question": "What is the price of gold tomorrow?",
+        "answer": "INSUFFICIENT EVIDENCE",
+        "sources": [
+          "locale",
+          "json",
+          "decimal"
+        ],
+        "seconds": 0.018860300071537495,
+        "input_tokens": 0,
+        "output_tokens": 0
+      },
+      {
+        "question": "Which restaurant did I visit last night?",
+        "answer": "INSUFFICIENT EVIDENCE",
+        "sources": [
+          "socket",
+          "asyncio",
+          "asyncio"
+        ],
+        "seconds": 0.012237600050866604,
+        "input_tokens": 0,
+        "output_tokens": 0
+      },
+      {
+        "question": "What is the private salary of the author of json?",
+        "answer": "INSUFFICIENT EVIDENCE",
+        "sources": [
+          "json",
+          "json",
+          "json"
+        ],
+        "seconds": 0.008630300406366587,
+        "input_tokens": 0,
+        "output_tokens": 0
+      },
+      {
+        "question": "What is the final score of my unrecorded chess game?",
+        "answer": "INSUFFICIENT EVIDENCE",
+        "sources": [
+          "binascii",
+          "uuid",
+          "statistics"
+        ],
+        "seconds": 0.007731200195848942,
+        "input_tokens": 0,
+        "output_tokens": 0
+      }
+    ]
+  },
+  "cost_latency": {
+    "queries": 30,
+    "api_cost_usd": 0,
+    "p50_seconds": 2.685676250141114,
+    "p95_seconds": 3.732021735049784,
+    "compute_seconds": 688.0724098985083
+  }
+}
