@@ -6,7 +6,7 @@ from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parent
 
-def serve(title, description, fields, predict, assets=None):
+def serve(title, description, fields, predict, assets=None, job_status=None):
     assets = assets or {}
     config = json.dumps(fields).replace("<", "\\u003c")
     page = """<!doctype html><html lang="en"><meta charset="utf-8">
@@ -29,7 +29,10 @@ label.append(el);document.querySelector('#fields').append(label)}
 form.onsubmit=async e=>{e.preventDefault();let data=Object.fromEntries(new FormData(form));
 let out=document.querySelector('#result');out.textContent='Running…';
 try{let r=await fetch('/api/predict',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)});
-out.textContent=JSON.stringify(await r.json(),null,2)}catch(e){out.textContent=String(e)}};
+let result=await r.json();if(result.job_id){let id=result.job_id;
+for(let i=0;i<180;i++){await new Promise(ok=>setTimeout(ok,2000));let s=await fetch('/api/jobs/'+id);result=await s.json();
+if(result.status!=='running'){result=result.result??result;break}out.textContent='Generating… '+(i*2+2)+' seconds'}}
+out.textContent=JSON.stringify(result,null,2)}catch(e){out.textContent=String(e)}};
 fetch('/api/assets').then(r=>r.json()).then(a=>{for(const [name,url] of Object.entries(a)){let s=document.createElement('section');let l=document.createElement('a');l.href=url;l.textContent=name;s.append(l);if(name.startsWith('Sample image')){let im=document.createElement('img');im.src=url;im.style.width='110px';im.style.display='block';s.append(im)}document.querySelector('#assets').append(s)}})
 </script></html>""".replace("__TITLE__", title).replace("__DESC__", description).replace("__CONFIG__", config)
     class Handler(BaseHTTPRequestHandler):
@@ -39,13 +42,17 @@ fetch('/api/assets').then(r=>r.json()).then(a=>{for(const [name,url] of Object.e
             self.send_header("Content-Length", str(len(body)))
             self.send_header("X-Content-Type-Options", "nosniff")
             self.end_headers()
-            self.wfile.write(body)
+            try: self.wfile.write(body)
+            except (BrokenPipeError, ConnectionResetError): pass
         def js(self, status, data):
             self.send(status, json.dumps(data, allow_nan=False).encode(), "application/json")
         def do_GET(self):
             path = urlsplit(self.path).path
             if path == "/": return self.send(200, page.encode(), "text/html; charset=utf-8")
             if path == "/healthz": return self.js(200, {"status":"ok"})
+            if job_status and path.startswith("/api/jobs/"):
+                result=job_status(path.rsplit("/",1)[-1])
+                return self.js(200,result) if result else self.js(404,{"error":"Unknown or expired job"})
             if path == "/api/assets": return self.js(200, {k:"/assets/"+str(i) for i,k in enumerate(assets)})
             for i, file in enumerate(assets.values()):
                 if path == "/assets/"+str(i):
@@ -61,7 +68,7 @@ fetch('/api/assets').then(r=>r.json()).then(a=>{for(const [name,url] of Object.e
                 data = json.loads(self.rfile.read(size))
                 if not isinstance(data, dict): raise ValueError("Expected a JSON object")
                 result = predict(data)
-                self.js(200, result)
+                self.js(202 if "job_id" in result else 200, result)
             except (ValueError, KeyError, TypeError, OverflowError) as e:
                 self.js(400, {"error":str(e)})
     ThreadingHTTPServer(("0.0.0.0", int(os.getenv("PORT", "8000"))), Handler).serve_forever()

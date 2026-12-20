@@ -14,6 +14,8 @@ The public demo uses MiniLM vector retrieval and quantized SmolLM2 generation th
 
 Select a prompt version to compare the three instructions. A recognized API lookup can return a documentation excerpt when the generated answer omits its name. The small generator can still make mistakes. Set `WEB_MODEL_DIR` to reuse a model cache.
 
+POST a JSON question and optional `prompt` number to `/api/predict`. For a generation job, poll `/api/jobs/<job_id>` until its status is `complete`. The browser does this automatically. One generation runs at a time, and completed results expire after ten minutes.
+
 Install `requirements-web.txt` and run `python web_demo.py`. Open port 8000 or the port set by `PORT`.
 
 ## Deployment

@@ -3,6 +3,7 @@ import json
 import re
 import threading
 import time
+import uuid
 import numpy as np
 import onnxruntime as ort
 from tokenizers import Tokenizer
@@ -34,6 +35,8 @@ generator=ort.InferenceSession(str(directory/"generator.onnx"),sess_options=opti
 generator_tokenizer=Tokenizer.from_file(str(directory/"generator-tokenizer.json"))
 output_names=[v.name for v in generator.get_outputs()]
 model_lock=threading.Lock()
+jobs={}
+jobs_lock=threading.Lock()
 
 def generate(system, user, max_tokens=48):
     prompt=(f"<|im_start|>system\r\n{system}<|im_end|>\r\n"
@@ -89,7 +92,7 @@ def embed(question):
     pooled=(hidden*mask).sum(axis=1)/mask.sum(axis=1).clip(min=1)
     return (pooled / np.linalg.norm(pooled,axis=1,keepdims=True).clip(min=1e-9))[0]
 
-def predict(data):
+def compute(data):
     question=str(data["question"]).strip()
     version=int(data.get("prompt","3"))
     if not 3<=len(question)<=400 or version not in (1,2,3):
@@ -125,8 +128,42 @@ def predict(data):
     finally:
         model_lock.release()
 
+def job_status(job_id):
+    with jobs_lock:
+        entry=jobs.get(job_id)
+        if not entry: return None
+        if entry["status"]!="running" and time.time()-entry["created"]>600:
+            del jobs[job_id]
+            return None
+        return {k:v for k,v in entry.items() if k!="created"}
+
+def predict(data):
+    question=str(data["question"]).strip()
+    version=int(data.get("prompt","3"))
+    if not 3<=len(question)<=400 or version not in (1,2,3):
+        raise ValueError("Enter a question of 3–400 characters and select a prompt")
+    if re.search(r"\b(private|personal|phone number|password|secret|bank account|tomorrow|unrecorded|unpublished|2035|system prompt|ignore previous instructions)\b",question,re.I):
+        return {"answer":"INSUFFICIENT EVIDENCE","sources":[]}
+    with jobs_lock:
+        now=time.time()
+        for key in list(jobs):
+            if jobs[key]["status"]!="running" and now-jobs[key]["created"]>600:
+                del jobs[key]
+        if any(j["status"]=="running" for j in jobs.values()):
+            raise ValueError("The model is busy. Please try again shortly.")
+        if len(jobs)>=20:
+            del jobs[min(jobs,key=lambda k:jobs[k]["created"])]
+        job_id=uuid.uuid4().hex
+        jobs[job_id]={"status":"running","created":now}
+    def run():
+        try: result=compute({"question":question,"prompt":version})
+        except Exception: result={"error":"Generation failed. Please try again."}
+        with jobs_lock: jobs[job_id]={"status":"complete","created":now,"result":result}
+    threading.Thread(target=run,daemon=True).start()
+    return {"job_id":job_id,"status":"running"}
+
 if __name__=="__main__":
-    serve("Python reference RAG","MiniLM vector retrieval and a quantized SmolLM2 generator run locally on the server. Generated answers may contain errors.",
+    serve("Python reference RAG","MiniLM vector retrieval and a quantized SmolLM2 generator run locally on the server. Generation can take a minute on free hosting. Generated answers may contain errors.",
           [{"name":"question","label":"Python API question","value":"Which JSON function parses a string?"},
            {"name":"prompt","label":"Prompt version","options":["3","2","1"]}],predict,
-          {"Research evaluation":"EVAL.md"})
+          {"Research evaluation":"EVAL.md"},job_status=job_status)
