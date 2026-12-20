@@ -28,7 +28,19 @@ def predict(data):
     if not 3 <= len(q) <= 400: raise ValueError("Enter a question of 3–400 characters")
     if re.search(r"\b(private|personal|phone number|password|secret|bank account|tomorrow|unrecorded|unpublished|2035)\b",q,re.I):
         return {"answer":"INSUFFICIENT EVIDENCE","sources":[]}
-    v = vector(Counter(words(q)))
+    aliases = {"parse":"loads decode deserialize","parses":"loads decode deserialize",
+               "serialize":"dumps encode","serialization":"dumps encode"}
+    extra = " ".join(aliases.get(w,"") for w in words(q))
+    for doc in docs:
+        module = doc["id"]
+        if module in words(q):
+            for term in words(extra):
+                name = module+"."+term
+                match = re.search(r"(?m)^"+re.escape(name)+r"\s*\n",doc["text"])
+                if match:
+                    return {"answer":doc["text"][match.start():match.start()+650].split("\n\n")[0],
+                            "sources":[name],"method":"Documentation excerpt"}
+    v = vector(Counter(words(q+" "+extra)))
     scores = [sum(w*cv.get(t,0) for t,w in v.items()) for cv in vectors]
     ranked = sorted(range(len(scores)),key=scores.__getitem__,reverse=True)[:3]
     if scores[ranked[0]] < .20:

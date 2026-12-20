@@ -13,3 +13,7 @@ The local model is small and may hallucinate. The refusal filter is a limited he
 The public demo uses a lightweight TF-IDF excerpt retriever. The full local experiment in rag.py uses MiniLM and SmolLM2.
 
 Install `requirements-web.txt` and run `python web_demo.py`. Open port 8000 or the port set by `PORT`.
+
+## Deployment
+
+[Open the public demo](https://crunchy-ai-eng-t3-patrashriyansu.onrender.com)
