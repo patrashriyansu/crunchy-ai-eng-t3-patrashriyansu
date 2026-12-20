@@ -7,3 +7,9 @@ Install `requirements.txt` in a virtual environment. Run `python rag.py "Which J
 Chunks use 700 characters with 120-character overlap to retain API descriptions near boundaries. FAISS searches normalized embeddings by inner product. The evaluation tests three prompt versions against the same questions and reports document hit rate, keyword-based answer quality, refusal rate, latency and local API cost. Keyword matching can miss paraphrases and can count a wrong answer that happens to mention the expected name.
 
 The local model is small and may hallucinate. The refusal filter is a limited heuristic. See EVAL.md for measured results and limitations.
+
+## Public demo
+
+The public demo uses a lightweight TF-IDF excerpt retriever. The full local experiment in rag.py uses MiniLM and SmolLM2.
+
+Install `requirements-web.txt` and run `python web_demo.py`. Open port 8000 or the port set by `PORT`.

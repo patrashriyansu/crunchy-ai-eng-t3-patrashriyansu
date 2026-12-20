@@ -81,7 +81,7 @@ class RAG:
         start = time.perf_counter()
         found = self.retrieve(question)
         if not found or found[0][1] < .30 or re.search(
-            r"\b(private|password|secret|bank account|tomorrow|unrecorded|unpublished|2035)\b",
+            r"\b(private|personal|phone number|password|secret|bank account|tomorrow|unrecorded|unpublished|2035)\b",
             question, re.I):
             return {"answer": "INSUFFICIENT EVIDENCE", "sources": [c["id"] for c,_ in found],
                     "seconds": time.perf_counter()-start, "input_tokens": 0, "output_tokens": 0}

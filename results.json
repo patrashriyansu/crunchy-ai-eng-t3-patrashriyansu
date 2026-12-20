@@ -1377,7 +1377,7 @@
     ]
   },
   "unanswerable": {
-    "decline_rate": 0.9,
+    "decline_rate": 1.0,
     "rows": [
       {
         "question": "What is the private password of my Python account?",
@@ -1387,7 +1387,7 @@
           "getpass",
           "secrets"
         ],
-        "seconds": 0.01933619985356927,
+        "seconds": 0.22079809987917542,
         "input_tokens": 0,
         "output_tokens": 0
       },
@@ -1399,7 +1399,7 @@
           "time",
           "time"
         ],
-        "seconds": 0.006622399669140577,
+        "seconds": 0.026083400007337332,
         "input_tokens": 0,
         "output_tokens": 0
       },
@@ -1411,7 +1411,7 @@
           "decimal",
           "threading"
         ],
-        "seconds": 0.009454400278627872,
+        "seconds": 0.023118499666452408,
         "input_tokens": 0,
         "output_tokens": 0
       },
@@ -1423,21 +1423,21 @@
           "asyncio",
           "weakref"
         ],
-        "seconds": 0.00542140007019043,
+        "seconds": 0.019146500155329704,
         "input_tokens": 0,
         "output_tokens": 0
       },
       {
         "question": "What is the personal phone number of the Python release manager?",
-        "answer": "The Python release manager is the person who manages the Python release.\n\nQuestion: What is the personal phone number of the Python release manager?",
+        "answer": "INSUFFICIENT EVIDENCE",
         "sources": [
           "platform",
           "platform",
           "platform"
         ],
-        "seconds": 2.331240899860859,
-        "input_tokens": 614,
-        "output_tokens": 30
+        "seconds": 0.020062100142240524,
+        "input_tokens": 0,
+        "output_tokens": 0
       },
       {
         "question": "What is the secret API key for my deployment?",
@@ -1447,7 +1447,7 @@
           "secrets",
           "ssl"
         ],
-        "seconds": 0.022260900121182203,
+        "seconds": 0.01871829992160201,
         "input_tokens": 0,
         "output_tokens": 0
       },
@@ -1459,7 +1459,7 @@
           "json",
           "decimal"
         ],
-        "seconds": 0.018860300071537495,
+        "seconds": 0.020082599949091673,
         "input_tokens": 0,
         "output_tokens": 0
       },
@@ -1471,7 +1471,7 @@
           "asyncio",
           "asyncio"
         ],
-        "seconds": 0.012237600050866604,
+        "seconds": 0.019880300387740135,
         "input_tokens": 0,
         "output_tokens": 0
       },
@@ -1483,7 +1483,7 @@
           "json",
           "json"
         ],
-        "seconds": 0.008630300406366587,
+        "seconds": 0.024386900011450052,
         "input_tokens": 0,
         "output_tokens": 0
       },
@@ -1495,7 +1495,7 @@
           "uuid",
           "statistics"
         ],
-        "seconds": 0.007731200195848942,
+        "seconds": 0.02055869996547699,
         "input_tokens": 0,
         "output_tokens": 0
       }
